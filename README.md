@@ -87,7 +87,7 @@ These figures describe only the current three-sample test set. They are not repr
 
 - The dataset is too small to support reliable language-level performance claims.
 - Recognition output may contain incorrect words or scripts.
-- Unicode and punctuation normalization does not resolve transliteration or cross-script differences.
+- The normalized report applies Unicode NFC and case folding, replaces punctuation with spaces, and collapses whitespace. It preserves Telugu and Devanagari text in its original script. It does not translate or transliterate, so equivalent speech written in different scripts can still yield a nonzero error rate.
 - Reference transcript accuracy must be verified against the recordings.
 - Results depend on the model version, decoding configuration, audio quality, and transcript conventions.
 
